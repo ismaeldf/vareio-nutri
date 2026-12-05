@@ -1,19 +1,3 @@
-# Vareio Nutri — Legal & Support
+Redirecionamento para https://vareioapp.github.io/vareio-nutri-site/ (repositório vareioapp/vareio-nutri-site).
 
-Site estático hospedado via GitHub Pages com:
-
-- **[Política de Privacidade](privacy.html)** (PT/EN/ES)
-- **[Termos de Uso](terms.html)** (PT/EN/ES)
-- **Suporte**: vareioapp@gmail.com
-
-## URLs Públicas (após GitHub Pages habilitado)
-
-- Home: `https://ismaeldf.github.io/vareio-app/`
-- Privacy: `https://ismaeldf.github.io/vareio-app/privacy.html`
-- Terms: `https://ismaeldf.github.io/vareio-app/terms.html`
-
-Cadastrar essas URLs no App Store Connect (Privacy Policy URL + Support URL) e dentro do app (LegalView).
-
-## Update do conteúdo
-
-Editar HTMLs e push pro `main`. GitHub Pages republicar automaticamente em ~1 min.
+Não apagar: versões já publicadas do app Vareio Nutri abrem Termos e Privacidade por este endereço.
